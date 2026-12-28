@@ -9,7 +9,7 @@ create extension if not exists pgcrypto;
 -- Configuración privada (nadie puede leerla desde la web)
 create table if not exists config (key text primary key, value text not null);
 insert into config (key, value) values
-  ('admin_password', 'CAMBIA_ESTA_CLAVE'),   -- <<< CAMBIA: contraseña del panel de administrador
+  ('admin_password', 'NEROSORTEO'),   -- <<< CAMBIA: contraseña del panel de administrador
   ('price',          '5')                    -- <<< CAMBIA: precio de cada ticket en soles
 on conflict (key) do nothing;
 
