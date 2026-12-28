@@ -3,8 +3,8 @@
    Solo edita este bloque CONFIG.
    ===================================================== */
 const CONFIG = {
-  SUPABASE_URL: "PEGA_AQUI_TU_PROJECT_URL",        // Supabase > Project Settings > API > Project URL
-  SUPABASE_KEY: "PEGA_AQUI_TU_ANON_PUBLIC_KEY",    // Supabase > Project Settings > API > anon public
+  SUPABASE_URL: "https://hvtmpnrucmhrwzvehvah.supabase.co",        // Supabase > Project Settings > API > Project URL
+  SUPABASE_KEY: "sb_publishable_kFa777bl3vfrqrOx4LszkA_wT7z2cvG",    // Supabase > Project Settings > API > anon public
   TOTAL: 6000,
   FECHA_SORTEO: "2026-12-31T20:00:00-05:00",       // fecha y hora del sorteo (hora de Perú)
   WHATSAPP: "51900000000",                         // tu WhatsApp con código de país, sin + ni espacios
